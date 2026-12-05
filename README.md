@@ -1,10 +1,12 @@
-# InternConnect - Front-End (Phase 4)
+# InternConnect - Front-End (Phase 4) and Back-End (Phase 5)
 
 **The Ultimate Training & Co-op Platform.** One place for students in Saudi Arabia to find Co-op, internship and summer training, apply, and track every application. Companies post training roles and shortlist applicants; admins approve companies and moderate listings.
 
 Team 14 · SWE 363-01 · KFUPM
 
-This repository is the **React front-end prototype** for Milestone 4. There is no backend yet: all data is demo data stored in your browser (localStorage), so every screen and flow is fully interactive.
+This repository holds the **React front-end** (Phase 4, in `src/`) and the **Node.js + Express + MongoDB back-end** (Phase 5, in [`server/`](server/README.md)). The front-end still runs on demo data stored in your browser (localStorage); connecting it to the API is Phase 6.
+
+> **Back-end (Phase 5):** setup, environment variables, tests and the full API reference are in **[server/README.md](server/README.md)**.
 
 - Phase 3 annotated wireframes (Figma): https://www.figma.com/design/TTgWHwlEfcfQgtLAXtT716/InternConnect---Phase-3-Annotated-Wireframes?node-id=0-1
 - Phase 3 clickable prototype (Figma Make): https://www.figma.com/make/Kq6KXCPbxBB8ZD8cK04Jdz/InternConnect-Desktop-Prototype
