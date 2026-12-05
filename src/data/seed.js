@@ -9,8 +9,8 @@
 
   Demo logins are listed in README.md and on the login page.
 */
-import { ACCOUNT_STATUS, APP_STATUS, LISTING_SOURCE, POSTING_STATUS, ROLES } from '../lib/constants'
-import { daysFromNow } from '../lib/format'
+import { ACCOUNT_STATUS, APP_STATUS, LISTING_SOURCE, POSTING_STATUS, ROLES } from '../lib/constants.js'
+import { daysFromNow } from '../lib/format.js'
 
 const DEMO_PASSWORD_STUDENT = 'Student123'
 const DEMO_PASSWORD_COMPANY = 'Company123'
